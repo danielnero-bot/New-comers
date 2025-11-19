@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pastoral Care App</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#3A7CA5",
+              "primary-dark": "#135bec", 
+              "background-light": "#F9F9F9",
+              "background-dark": "#101622",
+              "text-light": "#333333",
+              "text-dark": "#E0E0E0",
+              "input-light": "#FFFFFF",
+              "input-dark": "#1C2431",
+              "border-light": "#D1D5DB",
+              "border-dark": "#4B5563",
+              "placeholder-light": "#9CA3AF",
+              "placeholder-dark": "#6B7280",
+              "accent": "#D9B87E",
+              "accent-green": "#50E3C2",
+              "accent-yellow": "#F5A623",
+              "accent-red": "#D0021B",
+              "engaged": "#7ED321",
+              "hesitant": "#F5A623",
+              "needs-support": "#D0021B",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+    <div id="root"></div>
+  </body>
+</html>
